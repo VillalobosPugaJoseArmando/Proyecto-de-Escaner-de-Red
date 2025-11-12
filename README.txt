@@ -1,0 +1,1 @@
+"Pienso aprender a usar un control de versiones con Git, para asi tener un mejor manejo de mi proyecto en el caso de hacer un cambio el cual rompe alguna cosa y poder identificar en que momento se rompio esa funcion de manera mas rapida y eficaz." 
