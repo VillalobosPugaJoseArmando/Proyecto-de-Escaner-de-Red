@@ -5,3 +5,5 @@ En este proyecto se harán algunas modificaciones constantes"
 
 
 pero que pasa chavales" 
+
+Este proyecto está hecho en Git desde la rama B.
