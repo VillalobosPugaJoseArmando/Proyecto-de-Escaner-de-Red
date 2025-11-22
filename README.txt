@@ -12,3 +12,6 @@ Este proyecto está hecho en Git desde la rama A.
 
 Este proyecto está hecho en Git desde la rama B.
 
+
+
+Etapa 1: Planificación del proyecto.
