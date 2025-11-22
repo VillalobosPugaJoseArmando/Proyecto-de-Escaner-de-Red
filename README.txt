@@ -17,3 +17,4 @@ Este proyecto está hecho en Git desde la rama B.
 Etapa 1: Planificación del proyecto.
 Etapa 2: Diseño del proyecto.
 Etapa 3: Implementación del proyecto.
+Etapa 4: Pruebas realizadas en el proyecto.
